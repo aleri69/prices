@@ -1,0 +1,938 @@
+{
+  "ok": true,
+  "schema": "bahabar-market-v1",
+  "generated_at": "2026-12-23T18:26:32.977000+00:00",
+  "source": {
+    "name": "TGJU",
+    "url": "https://www.tgju.org/",
+    "attribution": "Prices scraped from public TGJU pages",
+    "extractor_version": 8,
+    "price_basis": "visible_market_price",
+    "unit": "TOMAN",
+    "sampled_at": "2026-12-23T18:26:32.977000+00:00",
+    "market_time_verified": false,
+    "missing_markets": [],
+    "observation_quality": "degraded",
+    "missing_core_markets": [],
+    "missing_domestic_markets": [],
+    "old_markets": [
+      "AED",
+      "AFN",
+      "AMD100",
+      "AUD",
+      "AZN",
+      "CAD",
+      "CHF",
+      "CNY",
+      "EUR",
+      "GBP",
+      "GEL",
+      "GOLD18K",
+      "GOLD24K",
+      "INR",
+      "IQD100",
+      "JPY100",
+      "MAZANEH",
+      "MYR",
+      "OMR",
+      "OUNCE",
+      "RUB",
+      "SAR",
+      "SEKE_1G",
+      "SEKE_BAHAR",
+      "SEKE_EMAMI",
+      "SEKE_NIM",
+      "SEKE_ROB",
+      "THB",
+      "TRY",
+      "USD",
+      "USDT"
+    ],
+    "frozen_markets": [],
+    "input_mode": "network",
+    "rejected_markets": {}
+  },
+  "market_count": 39,
+  "data": {
+    "date": "2026-12-23T18:26:32.977000+00:00",
+    "gold": {
+      "GOLD18K": {
+        "current": 25036900.0,
+        "min": {
+          "1hour": 25036900.0
+        },
+        "max": {
+          "1hour": 25036900.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 250369000.0,
+          "raw_unit": "IRR",
+          "label": "طلای 18 عیار",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "GOLD24K": {
+        "current": 33382200.0,
+        "min": {
+          "1hour": 33382200.0
+        },
+        "max": {
+          "1hour": 33382200.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 333822000.0,
+          "raw_unit": "IRR",
+          "label": "طلای 24 عیار",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "MAZANEH": {
+        "current": 108454000.0,
+        "min": {
+          "1hour": 108454000.0
+        },
+        "max": {
+          "1hour": 108454000.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 1084540000.0,
+          "raw_unit": "IRR",
+          "label": "مثقال طلا",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "OUNCE": {
+        "current": 1043502750.0,
+        "min": {
+          "1hour": 1043502750.0
+        },
+        "max": {
+          "1hour": 1043502750.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 3604.5,
+          "raw_unit": "USD",
+          "label": "انس طلا",
+          "observed_label": "۲۱:۲۰:۵۶",
+          "observed_on": null,
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-23T18:26:32.977000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "SEKE_1G": {
+        "current": 36000000.0,
+        "min": {
+          "1hour": 36000000.0
+        },
+        "max": {
+          "1hour": 36000000.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 360000000.0,
+          "raw_unit": "IRR",
+          "label": "سکه گرمی",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-20T18:30:22.555000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "SEKE_BAHAR": {
+        "current": 246500000.0,
+        "min": {
+          "1hour": 246500000.0
+        },
+        "max": {
+          "1hour": 246500000.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 2465000000.0,
+          "raw_unit": "IRR",
+          "label": "سکه بهار آزادی",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "SEKE_EMAMI": {
+        "current": 252260000.0,
+        "min": {
+          "1hour": 252260000.0
+        },
+        "max": {
+          "1hour": 252260000.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 2522600000.0,
+          "raw_unit": "IRR",
+          "label": "سکه امامی",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "SEKE_NIM": {
+        "current": 130270000.0,
+        "min": {
+          "1hour": 130270000.0
+        },
+        "max": {
+          "1hour": 130270000.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 1302700000.0,
+          "raw_unit": "IRR",
+          "label": "نیم سکه",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "SEKE_PRS100": {
+        "current": 2890000.0,
+        "min": {
+          "1hour": 2890000.0
+        },
+        "max": {
+          "1hour": 2890000.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 28900000.0,
+          "raw_unit": "IRR",
+          "label": "سکه پارسیان ۰/۱۰۰",
+          "observed_label": null,
+          "observed_on": null,
+          "observed_at": null,
+          "observation_quality": "sample_time_only",
+          "last_price_change_at": "2026-12-20T18:30:22.555000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "SEKE_PRS200": {
+        "current": 5430000.0,
+        "min": {
+          "1hour": 5430000.0
+        },
+        "max": {
+          "1hour": 5430000.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 54300000.0,
+          "raw_unit": "IRR",
+          "label": "سکه پارسیان ۰/۲۰۰",
+          "observed_label": null,
+          "observed_on": null,
+          "observed_at": null,
+          "observation_quality": "sample_time_only",
+          "last_price_change_at": "2026-12-20T18:30:22.555000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "SEKE_PRS400": {
+        "current": 10510000.0,
+        "min": {
+          "1hour": 10510000.0
+        },
+        "max": {
+          "1hour": 10510000.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 105100000.0,
+          "raw_unit": "IRR",
+          "label": "سکه پارسیان ۰/۴۰۰",
+          "observed_label": null,
+          "observed_on": null,
+          "observed_at": null,
+          "observation_quality": "sample_time_only",
+          "last_price_change_at": "2026-12-20T18:30:22.555000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "SEKE_PRS500": {
+        "current": 13050000.0,
+        "min": {
+          "1hour": 13050000.0
+        },
+        "max": {
+          "1hour": 13050000.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 130500000.0,
+          "raw_unit": "IRR",
+          "label": "سکه پارسیان ۰/۵۰۰",
+          "observed_label": null,
+          "observed_on": null,
+          "observed_at": null,
+          "observation_quality": "sample_time_only",
+          "last_price_change_at": "2026-12-20T18:30:22.555000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "SEKE_PRS700": {
+        "current": 18130000.0,
+        "min": {
+          "1hour": 18130000.0
+        },
+        "max": {
+          "1hour": 18130000.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 181300000.0,
+          "raw_unit": "IRR",
+          "label": "سکه پارسیان ۰/۷۰۰",
+          "observed_label": null,
+          "observed_on": null,
+          "observed_at": null,
+          "observation_quality": "sample_time_only",
+          "last_price_change_at": "2026-12-20T18:30:22.555000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "SEKE_ROB": {
+        "current": 72430000.0,
+        "min": {
+          "1hour": 72430000.0
+        },
+        "max": {
+          "1hour": 72430000.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 724300000.0,
+          "raw_unit": "IRR",
+          "label": "ربع سکه",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      }
+    },
+    "currency": {
+      "AED": {
+        "current": 79093.0,
+        "min": {
+          "1hour": 79093.0
+        },
+        "max": {
+          "1hour": 79093.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 790930.0,
+          "raw_unit": "IRR",
+          "label": "درهم امارات",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "AFN": {
+        "current": 4327.0,
+        "min": {
+          "1hour": 4327.0
+        },
+        "max": {
+          "1hour": 4327.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 43270.0,
+          "raw_unit": "IRR",
+          "label": "افغانی",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-21T18:19:29.419000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "AMD100": {
+        "current": 81100.0,
+        "min": {
+          "1hour": 81100.0
+        },
+        "max": {
+          "1hour": 81100.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 8110.0,
+          "raw_unit": "IRR",
+          "label": "درام ارمنستان",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-21T18:19:29.419000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 100.0
+        }
+      },
+      "AUD": {
+        "current": 188460.0,
+        "min": {
+          "1hour": 188460.0
+        },
+        "max": {
+          "1hour": 188460.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 1884600.0,
+          "raw_unit": "IRR",
+          "label": "دلار استرالیا",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "AZN": {
+        "current": 170460.0,
+        "min": {
+          "1hour": 170460.0
+        },
+        "max": {
+          "1hour": 170460.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 1704600.0,
+          "raw_unit": "IRR",
+          "label": "منات آذربایجان",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "CAD": {
+        "current": 202070.0,
+        "min": {
+          "1hour": 202070.0
+        },
+        "max": {
+          "1hour": 202070.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 2020700.0,
+          "raw_unit": "IRR",
+          "label": "دلار کانادا",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "CHF": {
+        "current": 335570.0,
+        "min": {
+          "1hour": 335570.0
+        },
+        "max": {
+          "1hour": 335570.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 3355700.0,
+          "raw_unit": "IRR",
+          "label": "فرانک سوئیس",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "CNY": {
+        "current": 43240.0,
+        "min": {
+          "1hour": 43240.0
+        },
+        "max": {
+          "1hour": 43240.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 432400.0,
+          "raw_unit": "IRR",
+          "label": "یوان چین",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-21T18:19:29.419000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "EUR": {
+        "current": 310700.0,
+        "min": {
+          "1hour": 310700.0
+        },
+        "max": {
+          "1hour": 310700.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 3107000.0,
+          "raw_unit": "IRR",
+          "label": "یورو",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "GBP": {
+        "current": 370720.0,
+        "min": {
+          "1hour": 370720.0
+        },
+        "max": {
+          "1hour": 370720.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 3707200.0,
+          "raw_unit": "IRR",
+          "label": "پوند انگلیس",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "GEL": {
+        "current": 111980.0,
+        "min": {
+          "1hour": 111980.0
+        },
+        "max": {
+          "1hour": 111980.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 1119800.0,
+          "raw_unit": "IRR",
+          "label": "لاری گرجستان",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-21T18:19:29.419000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "INR": {
+        "current": 3127.0,
+        "min": {
+          "1hour": 3127.0
+        },
+        "max": {
+          "1hour": 3127.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 31270.0,
+          "raw_unit": "IRR",
+          "label": "روپیه هند",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "IQD100": {
+        "current": 18600.0,
+        "min": {
+          "1hour": 18600.0
+        },
+        "max": {
+          "1hour": 18600.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 1860.0,
+          "raw_unit": "IRR",
+          "label": "دینار عراق",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-21T18:19:29.419000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 100.0
+        }
+      },
+      "JPY100": {
+        "current": 179605.0,
+        "min": {
+          "1hour": 179605.0
+        },
+        "max": {
+          "1hour": 179605.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 1796050.0,
+          "raw_unit": "IRR",
+          "label": "ین ژاپن",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "MYR": {
+        "current": 69510.0,
+        "min": {
+          "1hour": 69510.0
+        },
+        "max": {
+          "1hour": 69510.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 695100.0,
+          "raw_unit": "IRR",
+          "label": "رینگیت مالزی",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "OMR": {
+        "current": 754230.0,
+        "min": {
+          "1hour": 754230.0
+        },
+        "max": {
+          "1hour": 754230.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 7542300.0,
+          "raw_unit": "IRR",
+          "label": "ریال عمان",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "RUB": {
+        "current": 3509.0,
+        "min": {
+          "1hour": 3509.0
+        },
+        "max": {
+          "1hour": 3509.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 35090.0,
+          "raw_unit": "IRR",
+          "label": "روبل روسیه",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "SAR": {
+        "current": 77311.0,
+        "min": {
+          "1hour": 77311.0
+        },
+        "max": {
+          "1hour": 77311.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 773110.0,
+          "raw_unit": "IRR",
+          "label": "ریال عربستان",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "THB": {
+        "current": 8526.0,
+        "min": {
+          "1hour": 8526.0
+        },
+        "max": {
+          "1hour": 8526.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 85260.0,
+          "raw_unit": "IRR",
+          "label": "بات تایلند",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "TRY": {
+        "current": 5630.0,
+        "min": {
+          "1hour": 5630.0
+        },
+        "max": {
+          "1hour": 5630.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 56300.0,
+          "raw_unit": "IRR",
+          "label": "لیر ترکیه",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-21T18:19:29.419000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "USD": {
+        "current": 289500.0,
+        "min": {
+          "1hour": 289500.0
+        },
+        "max": {
+          "1hour": 289500.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 2895000.0,
+          "raw_unit": "IRR",
+          "label": "دلار",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-22T18:23:25.982000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      }
+    },
+    "crypto": {
+      "BTC": {
+        "current": 13615483000.0,
+        "min": {
+          "1hour": 13615483000.0
+        },
+        "max": {
+          "1hour": 13615483000.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 136154830000.0,
+          "raw_unit": "IRR",
+          "label": "بیت کوین",
+          "observed_label": "۲۱:۵۳:۰۰",
+          "observed_on": null,
+          "observed_at": "2026-12-23T18:23:00+00:00",
+          "observation_quality": "clock_label",
+          "last_price_change_at": "2026-12-23T18:26:32.977000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "ETH": {
+        "current": 438809870.0,
+        "min": {
+          "1hour": 438809870.0
+        },
+        "max": {
+          "1hour": 438809870.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 4388098700.0,
+          "raw_unit": "IRR",
+          "label": "اتریوم",
+          "observed_label": "۲۱:۵۳:۰۰",
+          "observed_on": null,
+          "observed_at": "2026-12-23T18:23:00+00:00",
+          "observation_quality": "clock_label",
+          "last_price_change_at": "2026-12-23T18:26:32.977000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "USDT": {
+        "current": 290287.0,
+        "min": {
+          "1hour": 290287.0
+        },
+        "max": {
+          "1hour": 290287.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 2902870.0,
+          "raw_unit": "IRR",
+          "label": "تتر",
+          "observed_label": "۱ دی",
+          "observed_on": "2026-12-22",
+          "observed_at": null,
+          "observation_quality": "old",
+          "last_price_change_at": "2026-12-23T18:26:32.977000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      },
+      "XRP": {
+        "current": 223230.0,
+        "min": {
+          "1hour": 223230.0
+        },
+        "max": {
+          "1hour": 223230.0
+        },
+        "source": {
+          "provider": "tgju.org",
+          "raw_value": 2232300.0,
+          "raw_unit": "IRR",
+          "label": "ریپل",
+          "observed_label": "۲۱:۵۳:۰۱",
+          "observed_on": null,
+          "observed_at": "2026-12-23T18:23:01+00:00",
+          "observation_quality": "clock_label",
+          "last_price_change_at": "2026-12-23T18:26:32.977000+00:00",
+          "price_basis": "visible_market_price",
+          "app_unit_multiplier": 1.0
+        }
+      }
+    }
+  },
+  "pipeline": {
+    "crawler_started_at": "2026-12-23T18:26:30.093193+00:00",
+    "run_id": "51406493979",
+    "run_created_at": "2026-12-23T18:26:15Z",
+    "run_started_at": "2026-12-23T18:26:15Z",
+    "runner_first_step_at": "2026-12-23T18:26:25.074211928Z",
+    "run_queue_ms": 0,
+    "created_to_runner_ms": 10074,
+    "home_download_ms": 1062,
+    "home_parse_ms": 950,
+    "optional_source_ms": 872,
+    "state_and_build_ms": 2,
+    "generated_at": "2026-12-23T18:26:32.977000+00:00",
+    "publish_prepared_at": "2026-12-23T18:26:33.118798+00:00"
+  }
+}
