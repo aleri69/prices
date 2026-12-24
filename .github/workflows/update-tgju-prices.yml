@@ -1,0 +1,54 @@
+name: Update TGJU market data
+on:
+  schedule:
+    - cron: '17 9,21 * * *'
+      timezone: 'Asia/Tehran'
+permissions:
+  contents: read
+concurrency:
+  group: tgju-market-data
+  cancel-in-progress: false
+jobs:
+  crawl:
+    if: github.repository == 'aleri69/prices' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check scheduled slot
+        run: python scripts/check_slot.py
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Restore previous history
+        env:
+          PRICES_MIRROR_TOKEN: ${{ secrets.PRICES_MIRROR_TOKEN }}
+        run: python scripts/publish_mirrors.py restore
+      - name: Crawl once
+        id: fetch
+        env:
+          HTTPS_PROXY: ${{ secrets.PRICES_HTTPS_PROXY }}
+        run: timeout --kill-after=10s 240s python scripts/tgju_crawler.py --fallbacks --state-in build/previous-history.json --state-out build/history.json --output build/latest.json --health build/health.json
+      - name: Validate and publish identical snapshot
+        id: publish
+        env:
+          PRICES_MIRROR_TOKEN: ${{ secrets.PRICES_MIRROR_TOKEN }}
+        run: python scripts/publish_mirrors.py publish
+      - name: Report
+        if: always()
+        env:
+          FETCH: ${{ steps.fetch.outcome }}
+          PUBLISH: ${{ steps.publish.outcome }}
+        run: echo "Fetch=$FETCH Publication=$PUBLISH" >> "$GITHUB_STEP_SUMMARY"
+      - name: Send available crawler diagnostics
+        if: always()
+        continue-on-error: true
+        env:
+          JOB_STATUS: ${{ job.status }}
+          SERV00_UPLOAD_URL: ${{ secrets.SERV00_UPLOAD_URL }}
+          SERV00_UPLOAD_TOKEN: ${{ secrets.SERV00_UPLOAD_TOKEN }}
+        run: bash scripts/ci/report_crawl.sh
